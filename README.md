@@ -32,17 +32,10 @@ I build end-to-end web and mobile systems — from database design and APIs to t
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Vendex**](https://github.com/limobr/vendex3-backend) | Multi-shop point-of-sale system with accounts, products, sales and offline sync between a mobile app and the server ([backend](https://github.com/limobr/vendex3-backend) · [mobile app](https://github.com/limobr/vendex3-frontend)) | Django · React Native |
-| [**PureSeed**](https://github.com/limobr/pureseed) | Fast, SEO-focused rebuild of an agri-business website, moved off WordPress — static pages, light/dark theme, site search, contact form | Next.js 15 · Tailwind CSS |
+| [**PureSeed**](https://github.com/limobr/pureseed) · [live site](https://pureseed.vercel.app) | Fast, SEO-focused rebuild of an agri-business website, moved off WordPress — static pages, light/dark theme, site search, contact form | Next.js 15 · Tailwind CSS |
 | [**DukaPay**](https://github.com/limobr/DukaPay) | POS app for Kenyan small businesses — onboarding, sales, products and reports dashboard | React Native · Expo |
 | [**Hudumacare HMS**](https://github.com/limobr/Hudumacare_Django_HMS) | Hospital management system | Django |
 | **KofiTrack** *(private)* | Coffee-collection tracking platform with a web dashboard and an Android clerk app that updates itself from [public releases](https://github.com/limobr/KofiTrack_Releases) | TypeScript · React Native |
-
-## 📈 GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=limobr&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=limobr&layout=compact&hide_border=true" alt="Top languages">
-</p>
 
 ## 📫 Let's connect
 
